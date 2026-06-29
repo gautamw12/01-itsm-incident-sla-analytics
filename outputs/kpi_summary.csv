@@ -1,0 +1,2 @@
+total_incidents,open_backlog,mttr_hours,median_ttr_hours,sla_compliance_pct,breach_count,reopen_rate_pct,avg_csat
+6000,349,37.05,17.74,72.4,1559,6.6,4.04
